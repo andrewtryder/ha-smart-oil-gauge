@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.8.0](https://github.com/andrewtryder/ha-smart-oil-gauge/compare/v1.7.0...v1.8.0) (2026-12-04)
+
+
+### Features
+
+* sync on the gauge's upload schedule (experimental), Sync now action, upload interval sensors ([#108](https://github.com/andrewtryder/ha-smart-oil-gauge/issues/108)) ([1421196](https://github.com/andrewtryder/ha-smart-oil-gauge/commit/1421196da60033b59c26eb555d9e09522525dfc1))
+
+
+### Bug Fixes
+
+* refill amount shrinks as the refill ages out of the 8-day window ([#109](https://github.com/andrewtryder/ha-smart-oil-gauge/issues/109)) ([2d28c55](https://github.com/andrewtryder/ha-smart-oil-gauge/commit/2d28c558b0252f47476c61e7ac300fd1fbc05be3))
+
 ## [1.7.0](https://github.com/andrewtryder/ha-smart-oil-gauge/compare/v1.6.1...v1.7.0) (2026-11-24)
 
 
