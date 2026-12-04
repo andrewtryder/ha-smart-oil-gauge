@@ -1,0 +1,34 @@
+name: Resolve test dependencies (temporary)
+on:
+  push:
+    branches: [chore/modernize-test-dependencies]
+permissions:
+  contents: write
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          version: "0.13.6"
+          enable-cache: false
+      - name: Resolve lockfile
+        run: |
+          uv python install 3.14
+          uv lock --upgrade
+          uv lock --check
+      - name: Commit generated lockfile to migration branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add uv.lock
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(deps): regenerate uv lockfile"
+          gh auth setup-git
+          git push origin HEAD:refs/heads/chore/modernize-test-dependencies
