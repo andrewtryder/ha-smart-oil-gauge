@@ -6,6 +6,7 @@ See how much heating oil remains, track your tanks, and estimate when you may ne
 
 [![Latest release](https://img.shields.io/github/v/release/andrewtryder/ha-smart-oil-gauge?style=flat-square)](https://github.com/andrewtryder/ha-smart-oil-gauge/releases/latest)
 [![Validation on main](https://img.shields.io/github/actions/workflow/status/andrewtryder/ha-smart-oil-gauge/validate.yml?branch=main&style=flat-square&label=validation)](https://github.com/andrewtryder/ha-smart-oil-gauge/actions/workflows/validate.yml)
+[![HA compatibility on main](https://github.com/andrewtryder/ha-smart-oil-gauge/actions/workflows/ha-smoketest.yml/badge.svg?branch=main&event=push)](https://github.com/andrewtryder/ha-smart-oil-gauge/actions/workflows/ha-smoketest.yml)
 [![License](https://img.shields.io/github/license/andrewtryder/ha-smart-oil-gauge?style=flat-square)](LICENSE)
 [![HACS custom integration](https://img.shields.io/badge/HACS-Custom-orange?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=andrewtryder&repository=ha-smart-oil-gauge&category=integration)
 
